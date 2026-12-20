@@ -3,6 +3,13 @@ Repositorio de la actividad 4 de Algoritmos y Estructuras de Datos I (curso 2026
 
 La red de rutas y aeropuertos es un grafo dirigido y ponderado. En este caso los aeropuertos son los vértices, las aristas son las rutas directas entre dos aeropuertos y el peso es la distancia entre los aeropuertos.
 
+Las dos implementaciones de Dijkstra son las siguientes:
+
+| N | Implementación | Orden |
+|---|---|---|
+| 0 | Búsqueda lineal | O(n²) |
+| 1 | Cola de prioridad | O(a·log n) |
+
 
 ## Descargar los datos
 
