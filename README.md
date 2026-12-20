@@ -1,7 +1,7 @@
 # Ruta de menor distancia entre dos aeropuertos
 Repositorio de la actividad 4 de Algoritmos y Estructuras de Datos I (curso 2026-2027) sobre grafos de Álvaro Parra Sureda y Andrés López Cánovas. Se descargan los datasets de aeropuertos y rutas de OpenFlights y preprocesan en vuelos.graph para calcular la ruta de menor distancia entre dos aeropuertos con Dijkstra, comparando dos implementaciones.
 
-La red de rutas y aeropuertos es un grado dirigido y ponderado. En este caso los aeropuertos son los vértices, las aristas las rutas directas entre dos aeropuertos y el peso es la distancia entre los aeropuertos.
+La red de rutas y aeropuertos es un grafo dirigido y ponderado. En este caso los aeropuertos son los vértices, las aristas son las rutas directas entre dos aeropuertos y el peso es la distancia entre los aeropuertos.
 
 
 ## Descargar los datos
