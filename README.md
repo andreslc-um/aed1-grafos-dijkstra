@@ -1,16 +1,16 @@
 # Ruta de menor distancia entre dos aeropuertos
 Repositorio de la actividad 4 de Algoritmos y Estructuras de Datos I (curso 2026-2027) sobre grafos de Álvaro Parra Sureda y Andrés López Cánovas. Se descargan los datasets de aeropuertos y rutas de OpenFlights y preprocesan en vuelos.graph para calcular la ruta de menor distancia entre dos aeropuertos con Dijkstra, comparando dos implementaciones.
 
-La red de rutas y aeropuertos es un
+La red de rutas y aeropuertos es un grado dirigido y ponderado. En este caso los aeropuertos son los vértices, las aristas las rutas directas entre dos aeropuertos y el peso es la distancia entre los aeropuertos.
 
 
 ## Descargar los datos
 
 ```
-python scripts/descargar_datos.py
+python3 scripts/descargar_datos.py
 ```
 
-Esto descarga `airports.dat` y `routes.dat` de OpenFlights y crea el fichero `data/vuelos.graph`, con los datos preprocesados que lee el programa en C++.
+Esto descarga 'airports.dat' y 'routes.dat' de OpenFlights y crea el fichero 'data/vuelos.graph', con los datos preprocesados que lee el programa en C++.
 
 El script conserva solo los aeropuertos con código IATA y coordenadas válidas y las rutas directas entre ellos. Agrupa en un único arco las aerolíneas que hacen la misma ruta y calcula el peso de cada arco.
 
@@ -62,7 +62,7 @@ pip install matplotlib
 ```
 
 ```
-python scripts/analisis.py
+python3 scripts/analisis.py
 ```
 
 Ejecuta './rutas --comparar' sobre 15 pares de aeropuertos y genera en 'resultados/':
